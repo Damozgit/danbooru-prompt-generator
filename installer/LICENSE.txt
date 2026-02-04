@@ -1,0 +1,7 @@
+Danbooru Prompt Generator
+
+Copyright (c) <YOUR NAME>
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+[Add your chosen license text here or replace with a recognized license file such as MIT or Apache-2.0.]
