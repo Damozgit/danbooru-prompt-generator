@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.spec
+
+# Installer / signing artifacts
+installer/test_sign_cert.pfx
+*.pfx
+
+# VSCode
+.vscode/
+
+# Virtual environments
+.venv/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
